@@ -95,7 +95,7 @@ Paper path (unchanged): `t5_runs/S1_paper_final_v1/`
 
 ## Reproducing the paper results
 
-**### Reproduce results from existing caches:**
+### Reproduce results from existing caches
 
 1. Confirm `t5_runs/S1_paper_final_v1/` is present (shipped with this repo).
 2. Notebook: `SCENARIO = "S1"`, `T5_SMOKE = False`, `RUN_TAG = "paper_final_v1"`, then run all cells.
