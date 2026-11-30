@@ -1,0 +1,39 @@
+# Datasets
+covtype.data
+covtype.data.gz
+covtype.data.zip
+*.data
+*.data.gz
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env/
+
+# Jupyter / IDE
+.ipynb_checkpoints/
+.jupyter/
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Smoke-test caches (separate from paper results)
+t5_runs/*_smoke/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.log

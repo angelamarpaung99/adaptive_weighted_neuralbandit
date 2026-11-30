@@ -1,0 +1,8 @@
+Method,Inference (µs),Training (µs),Monitoring (µs),Model memory (MB)
+NeuralBandit1,16.46,7.69,0.04,0.13
+NeuralBandit2,121.29,26.58,0.08,8.08
+NeuralBandit3,156.67,28.0,0.08,8.08
+LinUCB,22.46,15.0,0.08,0.5
+W-NB,125.38,29.58,0.08,8.08
+NB2 + PH,126.25,28.25,0.54,8.08
+AW-NB,117.54,28.17,0.58,8.08

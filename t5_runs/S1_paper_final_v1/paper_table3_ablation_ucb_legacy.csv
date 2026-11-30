@@ -1,0 +1,4 @@
+Component,Treatment,Control,Overall change (pp),Overall SD (pp),Final change (pp),Final SD (pp)
+Reliability weighting (UCB variants),Combined,Combined uniform,1.8895733333333342,0.08752006246189153,1.883600000000003,0.1967849079579022
+Drift adaptation,Greedy + drift,Weighted greedy,0.8162800000000026,0.2223579016910475,1.0918000000000005,0.08251787685102249
+Uncertainty bonus,Combined,Greedy + drift,-0.25818666666666656,0.07815712663886994,-0.37740000000000107,0.15497193294271083
